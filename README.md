@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux Jenkins Core Update
 
 Check the installed Jenkins core version, compare it with the latest stable release, and update the Jenkins WAR files on a Linux host.
@@ -177,3 +178,7 @@ Contributions should preserve Bash compatibility, retain explicit maintenance sa
 ## License
 
 No license specified.
+=======
+# linux-jenkins-update
+BASH SCRIPT TO UPDATE JENKINS INTO LINUX SERVER
+>>>>>>> 5b06445184ab44d13b4af182cf1bf58ce3a70968
